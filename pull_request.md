@@ -15,3 +15,5 @@
 - Apuntar a rama y repositorio principal
 - Asignar reviewers (revisor)
 - Crear el Pull Request
+
+## Mark Strevel
